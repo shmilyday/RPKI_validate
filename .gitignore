@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 日志和临时文件
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+
+# 数据文件
+*.bz2
+*.gz
+*.zip
+*.rar
+
+# 输出文件
+*.csv
+*_summary.txt
+global_bgp_prefix_as.txt
+
+# 编辑器文件
+.vscode/
+.idea/
+*.sublime-*
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 虚拟环境
+venv/
+env/
+pyvenv/
+
+# 测试文件
+__tests__/
+test_*
+
+# 证书和密钥文件
+*.pem
+*.key
+*.crt
